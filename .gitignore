@@ -1,0 +1,73 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Environment
+.env
+.env.*
+.venv/
+venv/
+ENV/
+
+# Distribution / packaging
+.Python
+dist/
+build/
+*.egg-info/
+.eggs/
+*.egg
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# C extensions
+*.so
+
+# Data and DB
+*.sqlite3
+*.db
+*.log
+*.pot
+
+# OSX / Linux
+.DS_Store
+
+# Jupyter / IPython
+.ipynb_checkpoints
+
+# Gradio temp files
+/tracing/
+
+# IDE/editor
+.idea/
+.vscode/
+*~
+*.swp
+
+# Test output
+htmlcov/
+.coverage
+.tox/
+.nox/
+pytest_cache/
+
+# Misc
+__pypackages__/
+.cache/
+
+# Node (in case of frontend)
+node_modules/
+
+# Mac system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# VSCode settings
+.vscode/
+
+# Local dev env
+local.env
